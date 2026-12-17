@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="NJHihOPoxhMgjlM20nKs-5L0byli69e051ekLOflWjM" />
+  <title>2026 台灣接案 LINE／Email 防殺價・防無限改稿・高情商催款話術產生器（免費一鍵複製）</title>
+  <meta name="description" content="台灣自由工作者必備免費工具：遇到客戶砍價、要求免費試稿、無限改稿或尾款拖欠不知怎麼回？選擇 6 大接案情境與 3 種語氣（溫和／專業／堅定），輸入金額與窗口姓名一秒生成高情商 LINE／Email 回覆話術，一鍵複製貼上。" />
+  <link rel="canonical" href="https://wei1212wei.github.io/tw-freelance-scripts/" />
+  <meta property="og:title" content="2026 台灣接案高情商反殺價／防改稿／催款 LINE 話術產生器（免費）" />
+  <meta property="og:description" content="6 大接案最常踩雷情境 × 3 種語氣＝18 套台灣職場實戰話術，輸入金額與窗口稱呼一鍵複製貼上 LINE。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wei1212wei.github.io/tw-freelance-scripts/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "2026 台灣接案 LINE／Email 防殺價與催款話術產生器",
+    "url": "https://wei1212wei.github.io/tw-freelance-scripts/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "zh-Hant-TW",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --soft: #f0fdfa;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .topbar {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 13px;
+      padding: 8px 16px;
+    }
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+    }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+    .topbar a { color: #cbd5e1; text-decoration: none; font-weight: 500; }
+    .topbar a:hover, .topbar a.active { color: #5eead4; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 20px 16px 56px; }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); line-height: 1.3; }
+    .hero p { margin: 0 0 12px; color: #ccfbf1; font-size: 15px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.24);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 430px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 920px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+      margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 16.5px; }
+    .scenario-list { display: flex; flex-direction: column; gap: 8px; }
+    .sc-btn {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .sc-btn:hover { border-color: var(--primary); background: var(--soft); }
+    .sc-btn.active { border-color: var(--primary); background: var(--primary); color: #fff; }
+    .sc-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #334155;
+      flex: 0 0 auto;
+    }
+    .sc-btn.active .sc-tag { background: rgba(255,255,255,0.22); color: #fff; }
+    .tone-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 600px) { .tone-row { grid-template-columns: 1fr; } }
+    .tone-btn {
+      padding: 9px 10px;
+      border-radius: 9px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #1e293b;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tone-btn.active { background: #0f172a; border-color: #0f172a; color: #5eead4; }
+    .fields-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 540px) { .fields-grid { grid-template-columns: 1fr; } }
+    label.f { display: block; font-size: 12.5px; font-weight: 700; color: #334155; }
+    label.f input {
+      width: 100%;
+      margin-top: 4px;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .chat-bubble {
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      border-radius: 14px 14px 4px 14px;
+      padding: 16px 18px;
+      font-size: 15px;
+      color: #0f172a;
+      white-space: pre-wrap;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-amber { background: var(--amber); color: #0f172a; }
+    .btn-amber:hover { background: #fbbf24; }
+    .btn-outline { background: #fff; color: #0f172a; border-color: #cbd5e1; }
+    .toast { font-size: 13px; font-weight: 700; color: var(--primary-dark); }
+    .pro-card {
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      border: 2px solid #fbbf24;
+    }
+    .pro-card h3 { margin: 0 0 6px; font-size: 18px; color: #fde68a; }
+    .pro-card p { margin: 0 0 12px; font-size: 14px; color: #e2e8f0; }
+    .locked-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 640px) { .locked-grid { grid-template-columns: 1fr; } }
+    .locked-item {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 10px;
+      padding: 11px 12px;
+    }
+    .locked-item strong { display: block; font-size: 13.5px; color: #fff; margin-bottom: 3px; }
+    .locked-item span { font-size: 12.5px; color: #cbd5e1; }
+    footer {
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: #64748b;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <strong>台灣接案與職場免費工具系列</strong>
+      <nav aria-label="工具導覽">
+        <a href="https://wei1212wei.github.io/">🏠 全部工具</a>
+        <a href="https://wei1212wei.github.io/tw-freelance-scripts/" class="active">💬 防殺價催款話術</a>
+        <a href="https://wei1212wei.github.io/tw-labor-receipt/">📄 勞務報酬單 PDF</a>
+        <a href="https://wei1212wei.github.io/tw-id-watermark/">🛡️ 證件防盜浮水印</a>
+        <a href="https://wei1212wei.github.io/tw-freelance-calc/">🧮 接案反推報價</a>
+        <a href="https://wei1212wei.github.io/tw-year-end-calc/">🧧 年終與特休試算</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header class="hero">
+      <h1>2026 台灣接案 LINE／Email 高情商話術產生器</h1>
+      <p>客戶說「預算有限算便宜一點、以後會長期合作」、「先免費試稿一版」、「再微調第 6 次」或「尾款逾期不回」？選情境＋語氣，一鍵複製不卑不亢的標準回覆貼到 LINE！</p>
+      <div class="badges">
+        <span class="badge">💬 6 大高頻情境 × 3 種語氣（18 套）</span>
+        <span class="badge">📋 一鍵複製直接貼 LINE／Email</span>
+        <span class="badge">🔒 純本機生成・不留任何客戶個資</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card" aria-label="選擇情境">
+        <h2>1. 選擇您現在遇到的接案難題</h2>
+        <div class="scenario-list" id="scenarioList"></div>
+      </section>
+
+      <section aria-label="客製化與預覽">
+        <div class="card">
+          <h2>2. 選擇語氣並填入您的數字（選填）</h2>
+          <div class="tone-row" id="toneRow"></div>
+          <div class="fields-grid" id="fieldsGrid"></div>
+        </div>
+
+        <div class="card">
+          <h2>3. 立即複製貼到 LINE 或 Email</h2>
+          <div class="chat-bubble" id="scriptOutput"></div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="copyBtn">📋 一鍵複製這段話術</button>
+            <a class="btn btn-outline" href="https://wei1212wei.github.io/tw-labor-receipt/">📄 接著產出勞務報酬單 PDF</a>
+            <span class="toast" id="copyToast" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="pro-card">
+          <h3>🔒 需要完整 10 組 Word 話術庫＋白紙黑字台灣接案合約保護自己？</h3>
+          <p>
+            話術可以幫你擋下 80% 溝通摩擦，但遇到真正硬拗或拖款，還是需要<strong>可編輯台灣委任承攬合約＋窗口確認 SOW＋自動公式 Excel 扣繳表</strong>一次兜底！完整實戰包內含另外 4 組進階救命話術：
+          </p>
+          <div class="locked-grid" id="proGrid"></div>
+          <div class="btn-row">
+            <a class="btn btn-amber" href="https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25" target="_blank" rel="noopener">⚡ 一次買斷完整 Word／Excel 實戰包（自動 75 折約 NT$223）→</a>
+            <a class="btn btn-outline" href="https://weiwave3.gumroad.com/l/dpxrvc" target="_blank" rel="noopener">🎁 先免費領 $0+ 防踩雷檢查表</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 LocalFirst Indie Studio • 100% 純本機運算・不記錄您輸入的客戶名稱或金額</span>
+      <div>
+        <a href="https://wei1212wei.github.io/">全部台灣免費工具箱</a> ·
+        <a href="https://github.com/wei1212wei/tw-freelance-scripts" target="_blank" rel="noopener">GitHub 開源原始碼</a>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module">
+    import { TONES, SCENARIOS, PRO_LOCKED_SCENARIOS, generateScript } from './scripts-engine.js';
+
+    const FIELD_META = {
+      clientName: { label: '對方窗口稱呼', placeholder: '例：陳小姐、林經理', defaultVal: '陳小姐', type: 'text' },
+      quoteAmount: { label: '原報價／請款金額 (NT$)', placeholder: '38000', defaultVal: '38000', type: 'number' },
+      clientBudget: { label: '客戶開出的預算 (NT$)', placeholder: '25000', defaultVal: '25000', type: 'number' },
+      scopeSummary: { label: '縮減後核心交付項目', placeholder: 'A＋B 核心項目', defaultVal: 'A＋B 核心項目', type: 'text' },
+      testFee: { label: '付費試稿費用 (NT$)', placeholder: '4500', defaultVal: '4500', type: 'number' },
+      portfolioUrl: { label: '您的作品集網址', placeholder: 'https://...', defaultVal: '【附上作品集連結】', type: 'text' },
+      depositPct: { label: '訂金比例 (%)', placeholder: '40', defaultVal: '40', type: 'number' },
+      draftDate: { label: '預計交付初稿日', placeholder: '下週五', defaultVal: '下週五', type: 'text' },
+      freeRevisions: { label: '合約免費修改次數', placeholder: '2', defaultVal: '2', type: 'number' },
+      extraFee: { label: '超次追加費用 (NT$)', placeholder: '3500', defaultVal: '3500', type: 'number' },
+      extraDays: { label: '工期順延工作日數', placeholder: '2', defaultVal: '2', type: 'number' },
+      projectName: { label: '專案名稱', placeholder: '品牌官網設計', defaultVal: '品牌視覺設計專案', type: 'text' },
+      overdueDays: { label: '已逾期天數', placeholder: '7', defaultVal: '7', type: 'number' },
+      bankInfo: { label: '匯款帳戶資訊', placeholder: '銀行代碼＋帳號＋戶名', defaultVal: '【銀行代碼 822／帳號 XXXX-XXXX-XXXX／戶名】', type: 'text' }
+    };
+
+    const state = {
+      scenarioId: 'lowball',
+      toneId: 'pro',
+      values: Object.fromEntries(Object.entries(FIELD_META).map(([k, v]) => [k, v.defaultVal]))
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function renderScenarios() {
+      const box = $('scenarioList');
+      box.innerHTML = '';
+      SCENARIOS.forEach((sc) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'sc-btn' + (sc.id === state.scenarioId ? ' active' : '');
+        btn.innerHTML = `<span>${sc.title}</span><span class="sc-tag">${sc.badge}</span>`;
+        btn.addEventListener('click', () => {
+          state.scenarioId = sc.id;
+          renderScenarios();
+          renderFields();
+          renderScript();
+        });
+        box.appendChild(btn);
+      });
+    }
+
+    function renderTones() {
+      const box = $('toneRow');
+      box.innerHTML = '';
+      TONES.forEach((t) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'tone-btn' + (t.id === state.toneId ? ' active' : '');
+        btn.textContent = t.label;
+        btn.addEventListener('click', () => {
+          state.toneId = t.id;
+          renderTones();
+          renderScript();
+        });
+        box.appendChild(btn);
+      });
+    }
+
+    function renderFields() {
+      const sc = SCENARIOS.find((s) => s.id === state.scenarioId) || SCENARIOS[0];
+      const grid = $('fieldsGrid');
+      grid.innerHTML = '';
+      sc.fields.forEach((key) => {
+        const meta = FIELD_META[key];
+        const lbl = document.createElement('label');
+        lbl.className = 'f';
+        lbl.textContent = meta.label;
+        const inp = document.createElement('input');
+        inp.type = meta.type;
+        inp.id = `field_${key}`;
+        inp.placeholder = meta.placeholder;
+        inp.value = state.values[key] ?? '';
+        inp.addEventListener('input', () => {
+          state.values[key] = inp.value;
+          renderScript();
+        });
+        lbl.appendChild(inp);
+        grid.appendChild(lbl);
+      });
+    }
+
+    function renderScript() {
+      $('scriptOutput').textContent = generateScript(state.scenarioId, state.toneId, state.values);
+    }
+
+    function renderProGrid() {
+      const box = $('proGrid');
+      box.innerHTML = '';
+      PRO_LOCKED_SCENARIOS.forEach((item) => {
+        const div = document.createElement('div');
+        div.className = 'locked-item';
+        div.innerHTML = `<strong>🔐 ${item.title}</strong><span>${item.desc}</span>`;
+        box.appendChild(div);
+      });
+    }
+
+    $('copyBtn').addEventListener('click', async () => {
+      const text = $('scriptOutput').textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        $('copyToast').textContent = '✅ 已複製！直接打開 LINE 或 Email 貼上即可。';
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        $('copyToast').textContent = '✅ 已複製話術內容！';
+      }
+      setTimeout(() => { $('copyToast').textContent = ''; }, 3500);
+    });
+
+    renderScenarios();
+    renderTones();
+    renderFields();
+    renderScript();
+    renderProGrid();
+  </script>
+</body>
+</html>
